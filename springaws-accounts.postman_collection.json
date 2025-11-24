@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "SpringAWS Account Events API",
+    "_postman_id": "11111111-2222-3333-4444-555555555555",
+    "description": "Spring Boot demo: thread-safe accounts + SQS + SNS email notifications.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Account",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"accountNumber\": \"12345\",\n  \"ownerName\": \"Sir\",\n  \"initialBalance\": \"100.00\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8085/accounts",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8085",
+          "path": ["accounts"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Deposit Funds",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": \"50.00\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8085/accounts/12345/deposit",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8085",
+          "path": ["accounts", "12345", "deposit"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Account",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8085/accounts/12345",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8085",
+          "path": ["accounts", "12345"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
