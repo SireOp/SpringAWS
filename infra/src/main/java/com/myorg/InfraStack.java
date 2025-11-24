@@ -41,7 +41,7 @@ public class InfraStack extends Stack {
 
         // 3) Email subscription (replace with your real email)
         notificationsTopic.addSubscription(
-                new EmailSubscription("your-email@example.com")
+                new EmailSubscription("sireoputa@gmail.com")
         );
 
         // 4) Role for EventBridge Pipes to read SQS and publish SNS
